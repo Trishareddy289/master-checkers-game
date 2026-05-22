@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Master Checkers</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="game-wrapper">
+
+    <div class="top-panel">
+
+        <div class="player-card black-card">
+
+            <h2>BLACK</h2>
+
+            <p id="blackCount">
+                12 Pieces
+            </p>
+
+        </div>
+
+        <div class="game-title">
+            MASTER CHECKERS
+        </div>
+
+        <div class="player-card white-card">
+
+            <h2>WHITE</h2>
+
+            <p id="whiteCount">
+                12 Pieces
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="menu-panel">
+
+        <button onclick="setMode('ai')">
+            PLAY VS AI
+        </button>
+
+        <button onclick="setMode('multi')">
+            MULTIPLAYER
+        </button>
+
+        <button onclick="restartGame()">
+            NEW GAME
+        </button>
+
+    </div>
+
+    <div class="board-frame">
+
+        <div id="board"></div>
+
+    </div>
+
+    <div class="bottom-panel">
+
+        <div class="turn-box">
+
+            TURN :
+
+            <span id="turnText">
+                WHITE
+            </span>
+
+        </div>
+
+        <div class="captured-section">
+
+            <div class="capture-box">
+
+                <h3>BLACK CAPTURED</h3>
+
+                <div id="blackCaptured"></div>
+
+            </div>
+
+            <div class="capture-box">
+
+                <h3>WHITE CAPTURED</h3>
+
+                <div id="whiteCaptured"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
